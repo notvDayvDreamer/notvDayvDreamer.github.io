@@ -4,12 +4,17 @@
 
     <sitemap>
         <loc>https://shu-heng.top/post-sitemap.xml</loc>
-        <lastmod>2026-09-21T04:57:37.258Z</lastmod>
+        <lastmod>2026-12-11T04:43:50.413Z</lastmod>
     </sitemap>
 
     <sitemap>
         <loc>https://shu-heng.top/page-sitemap.xml</loc>
         
+    </sitemap>
+
+    <sitemap>
+        <loc>https://shu-heng.top/tag-sitemap.xml</loc>
+        <lastmod>2026-12-11T04:43:50.413Z</lastmod>
     </sitemap>
 
 </sitemapindex>
